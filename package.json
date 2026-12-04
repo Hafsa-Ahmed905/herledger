@@ -1,0 +1,14 @@
+{
+  "name": "herledger",
+  "version": "1.0.0",
+  "description": "HerLedger: from chat to credit. AI order tracker and loan-readiness report for women-led home businesses in Pakistan and Sri Lanka.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "reset": "node -e \"require('fs').rmSync('data/db.json',{force:true});console.log('Database reset. Demo data will be re-created on next start.')\""
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pdfkit": "^0.15.0"
+  }
+}

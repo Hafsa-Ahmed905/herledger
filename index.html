@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HerLedger | From chat to credit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="logo">H</div>
+      <div>
+        <h1>HerLedger</h1>
+        <p>From chat to credit</p>
+      </div>
+    </div>
+    <div class="country" id="countrySwitch" role="tablist" aria-label="Country">
+      <button data-c="PK" class="on">Pakistan · PKR</button>
+      <button data-c="LK">Sri Lanka · LKR</button>
+    </div>
+  </header>
+
+  <div class="bizbar" id="bizbar"></div>
+
+  <nav class="tabs" id="tabs">
+    <button data-tab="dashboard" class="on">Dashboard</button>
+    <button data-tab="chat">Chat → Order</button>
+    <button data-tab="orders">Orders</button>
+    <button data-tab="expenses">Expenses</button>
+    <button data-tab="report">Loan Report</button>
+  </nav>
+
+  <main>
+    <section id="tab-dashboard" class="panel on"></section>
+
+    <section id="tab-chat" class="panel">
+      <div class="card">
+        <h2>Paste a customer chat</h2>
+        <p class="muted">Copy messages from WhatsApp, Instagram or Facebook. Roman Urdu, English, Sinhala and Tamil (mixed is fine) all work.</p>
+        <div class="row gap">
+          <button class="chip" id="sampleBtn">Load sample chat</button>
+          <button class="chip" id="clearBtn">Clear</button>
+        </div>
+        <textarea id="chatText" rows="9" placeholder="Ayesha: 2 dabbe chocolate dates chahiye kal tak&#10;Sana: ek gift hamper bhej dena parso&#10;Hira: salam, kaise hain?"></textarea>
+        <div class="row gap">
+          <button class="btn" id="parseBtn">Extract orders</button>
+          <span class="muted" id="parseStatus"></span>
+        </div>
+      </div>
+      <div class="card" id="parsed" hidden></div>
+    </section>
+
+    <section id="tab-orders" class="panel"></section>
+    <section id="tab-expenses" class="panel"></section>
+    <section id="tab-report" class="panel"></section>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+  <footer class="foot">HerLedger · built for the Women-Led Businesses track · Pakistan + Sri Lanka</footer>
+  <script src="app.js"></script>
+</body>
+</html>
